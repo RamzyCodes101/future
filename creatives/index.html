@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Accra creatives directory</title>
+<meta name="claude:search" content="A directory website for finding photographers, videographers and graphic designers in Accra, Ghana. Visitors search and filter creatives by field, area, budget in cedis and availability, open portfolio profiles, and contact creatives on WhatsApp. Creatives can submit their own listing through a join form. Bright gold design with a kente-style stripe, like a local talent marketplace or freelancer listing site.">
+<meta name="description" content="Find photographers, videographers and graphic designers in Accra. Compare prices in cedis and chat on WhatsApp.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@700;800&family=DM+Sans:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- ============ TOP BAR ============ -->
+<header class="top">
+  <a class="logo" href="#top">Accra Creatives</a>
+  <nav>
+    <a href="#browse">Browse</a>
+    <a href="#how">How it works</a>
+    <a class="btn dark small" href="#join">List your work</a>
+  </nav>
+</header>
+
+<!-- ============ HERO: the first screen visitors see ============ -->
+<section class="hero" id="top">
+  <div class="hero-text">
+    <h1>Hire photographers, videographers and designers in Accra</h1>
+    <p class="lead">See their work, compare prices in cedis, and chat with them directly on WhatsApp.</p>
+
+    <form id="search-form" class="search" role="search">
+      <label for="q" class="sr">Search creatives</label>
+      <input id="q" type="search" placeholder="Try wedding, logo or Osu" autocomplete="off">
+      <button class="btn dark" type="submit">Search</button>
+    </form>
+
+    <div class="chips" id="hero-chips"></div>
+  </div>
+  <!-- Filled by app.js with three portfolio cards -->
+  <div class="hero-art" id="hero-art" aria-hidden="true"></div>
+</section>
+<div class="kente" aria-hidden="true"></div>
+
+<main>
+  <!-- ============ BROWSE: filters + the list of creatives ============ -->
+  <section class="band" id="browse">
+    <div class="wrap">
+      <div class="browse-head">
+        <h2 id="count">Creatives</h2>
+        <p class="note">Sample profiles for this demo. These are not real people.</p>
+      </div>
+
+      <div class="filters">
+        <label>Field
+          <select id="f-field"></select>
+        </label>
+        <label>Area
+          <select id="f-area"></select>
+        </label>
+        <label>Budget
+          <select id="f-budget">
+            <option value="0">Any budget</option>
+            <option value="500">Up to GH₵ 500</option>
+            <option value="1000">Up to GH₵ 1,000</option>
+            <option value="2500">Up to GH₵ 2,500</option>
+            <option value="5000">Up to GH₵ 5,000</option>
+          </select>
+        </label>
+        <label>Sort by
+          <select id="f-sort">
+            <option value="recommended">Recommended</option>
+            <option value="low">Price: low to high</option>
+            <option value="high">Price: high to low</option>
+          </select>
+        </label>
+        <label class="check"><input type="checkbox" id="f-available"> Available this week</label>
+        <label class="check"><input type="checkbox" id="f-verified"> Verified only</label>
+        <button class="btn ghost" type="button" id="f-reset">Clear filters</button>
+      </div>
+
+      <div class="grid" id="grid"></div>
+      <p class="empty" id="empty" hidden>No creatives match those filters yet. Try a bigger budget or another area.</p>
+    </div>
+  </section>
+
+  <!-- ============ HOW IT WORKS ============ -->
+  <section class="band how" id="how">
+    <div class="wrap">
+      <h2>How it works</h2>
+      <ol class="steps">
+        <li><h3>Browse and compare</h3><p>Filter by field, area and budget. Every profile shows real work and a starting price in cedis.</p></li>
+        <li><h3>Chat on WhatsApp</h3><p>Tap the WhatsApp button and a message opens, ready to send. Ask about dates, packages and delivery time.</p></li>
+        <li><h3>Agree and pay the creative</h3><p>You deal with the creative directly. Agree the price and deposit in writing before the job starts.</p></li>
+      </ol>
+      <p class="verified-note"><span class="badge ok">Verified</span> means we have spoken to the creative by phone and checked that the work in their portfolio is theirs.</p>
+    </div>
+  </section>
+
+  <!-- ============ JOIN: creatives submit their profile ============ -->
+  <section class="band join" id="join">
+    <div class="wrap join-grid">
+      <div>
+        <h2>Are you a creative in Accra?</h2>
+        <p>Listing is free. Fill in the form and we will review your profile, call you to verify it, and publish it within a few days.</p>
+        <p>Have your Instagram or TikTok ready. That is where we look at your work.</p>
+      </div>
+
+      <form id="join-form" class="card form">
+        <label>Full name or business name
+          <input id="j-name" required maxlength="60">
+        </label>
+        <div class="two">
+          <label>Field
+            <select id="j-field" required></select>
+          </label>
+          <label>Area
+            <select id="j-area" required></select>
+          </label>
+        </div>
+        <div class="two">
+          <label>Starting price (GH₵)
+            <input id="j-price" type="number" min="0" step="50" inputmode="numeric" required>
+          </label>
+          <label>WhatsApp number
+            <input id="j-phone" type="tel" inputmode="tel" placeholder="024 123 4567" required>
+          </label>
+        </div>
+        <label>Instagram or TikTok handle
+          <input id="j-social" placeholder="@yourname">
+        </label>
+        <label>About you and your work
+          <textarea id="j-bio" rows="3" maxlength="300" placeholder="What you do best, and for whom"></textarea>
+        </label>
+        <label class="check"><input type="checkbox" id="j-consent" required> I agree to have my name, work and WhatsApp number shown publicly on this directory.</label>
+        <button class="btn dark" type="submit">Send my details</button>
+
+        <div id="join-result" class="result" hidden>
+          <p><strong>Almost done.</strong> Send this message to us on WhatsApp so we can review your profile:</p>
+          <pre id="join-message"></pre>
+          <div class="actions">
+            <a class="btn wa" id="join-wa" href="#" rel="noopener">Send on WhatsApp</a>
+            <button class="btn ghost" type="button" id="join-copy">Copy message</button>
+          </div>
+        </div>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="kente" aria-hidden="true"></div>
+  <div class="wrap foot-in">
+    <a class="logo" href="#top">Accra Creatives</a>
+    <p>A directory of photographers, videographers and graphic designers in Greater Accra.</p>
+  </div>
+</footer>
+
+<!-- The profile pop-up. app.js fills it in when you open a creative. -->
+<dialog id="profile" aria-labelledby="p-name"></dialog>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
