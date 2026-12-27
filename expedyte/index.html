@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Websites for football academies | Expedyte Nova</title>
+<meta name="description" content="Expedyte Nova builds websites that turn parents into trial bookings for UK football academies. Live in 14 days, from £1,200.">
+<link rel="canonical" href="https://expedytenova.com/">
+<meta property="og:title" content="We help football academies fill their sessions">
+<meta property="og:description" content="A website that turns parents into trial bookings, live in 14 days.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://expedytenova.com/">
+<meta name="theme-color" content="#050508">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23c8ff47'/%3E%3Cpath d='M10 8h13v4h-8v2h7v4h-7v2h8v4H10z' fill='%23050508'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#050508;--raised:#12121b;--line:#2b2b38;--lime:#c8ff47;--chalk:#f0eee8;--soft:#b3b2bd;--on-chalk:#4b4a52;
+--display:'Syne',sans-serif;--body:'Schibsted Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:84px}
+body{background:var(--ink);color:var(--chalk);font:400 1.0625rem/1.6 var(--body);-webkit-font-smoothing:antialiased}
+.wrap{width:min(1160px,100% - 40px);margin-inline:auto}
+h1,h2,h3{font-family:var(--display);font-weight:800;line-height:1.08;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:clamp(1.8rem,4.2vw,3.1rem);max-width:18ch}
+h3{font-size:1.3rem;line-height:1.25}
+p{max-width:62ch}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--lime);outline-offset:3px}
+.light :focus-visible,.lime :focus-visible{outline-color:var(--ink)}
+.skip{position:absolute;left:-999px}.skip:focus{left:20px;top:12px;z-index:20;background:var(--lime);color:var(--ink);padding:10px 16px}
+section{padding:clamp(64px,9vw,120px) 0}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:0 26px;border:0;border-radius:8px;background:var(--lime);color:var(--ink);font:700 1.0625rem var(--body);text-decoration:none;cursor:pointer;transition:background .15s}
+.btn:hover{background:#dcff8a}
+.text-link{display:inline-flex;align-items:center;min-height:52px;font-weight:700;text-underline-offset:5px}
+header{position:sticky;top:0;z-index:10;background:var(--ink);border-bottom:1px solid var(--line)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:68px}
+.logo{font:800 1.2rem var(--display);text-decoration:none}.logo span{color:var(--lime)}
+nav{display:flex;align-items:center;gap:28px}
+nav a{text-decoration:none;font-weight:500}nav a:not(.btn):hover{color:var(--lime)}
+nav .btn{min-height:44px;padding:0 18px;font-size:1rem}
+/* hero */
+.hero{position:relative;overflow:hidden;padding:clamp(48px,7vw,88px) 0}
+.pitch{position:absolute;inset:0;width:100%;height:100%;stroke:#22222e;stroke-width:2;fill:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center}
+h1{font-size:clamp(2.15rem,5.4vw,4.3rem)}
+h1 em{font-style:normal;color:var(--lime)}
+.lead{margin:24px 0 32px;font-size:1.22rem;color:var(--soft);max-width:44ch}
+.actions{display:flex;flex-wrap:wrap;gap:8px 28px}
+/* demo */
+.demo{justify-self:center;width:min(330px,100%)}
+.phone{background:var(--chalk);color:var(--ink);border-radius:30px;border:9px solid #23232f;padding:22px 18px;min-height:480px;display:flex;flex-direction:column}
+.phone h2{font-size:1.4rem;max-width:none}
+.phone .q{margin:18px 0 8px;font-weight:700;font-size:1rem}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:8px}
+.phone button{font:700 1rem var(--body);cursor:pointer;min-height:46px;border-radius:8px;border:2px solid #c9c6bd;background:#fff;color:var(--ink)}
+.phone button[aria-pressed=true]{border-color:var(--ink);background:var(--lime)}
+.slots{display:grid;gap:8px}
+.slots button{display:flex;justify-content:space-between;align-items:center;padding:0 14px;font-weight:500}
+.phone .go{margin-top:auto;background:var(--ink);color:var(--chalk);border-color:var(--ink);width:100%}
+.phone .go:disabled{background:#d8d5cc;border-color:#d8d5cc;color:#5d5b62;cursor:not-allowed}
+.phone :focus-visible{outline-color:#3d6b00}
+.booked p{margin:14px 0}
+.caption{margin-top:14px;text-align:center;color:var(--soft);font-size:1rem}
+/* parents */
+.light{background:var(--chalk);color:var(--ink)}
+.light p{color:var(--on-chalk)}
+.split{display:grid;grid-template-columns:.85fr 1.15fr;gap:56px}
+.split>div>p{margin-top:20px}
+.answers{list-style:none;padding:0}
+.answers li{padding:22px 0;border-top:2px solid var(--ink)}
+.answers li p{margin-top:6px}
+/* work */
+.work{list-style:none;padding:0;margin-top:44px}
+.work a{display:grid;grid-template-columns:1fr 1fr auto;gap:24px;align-items:center;padding:28px 0;border-top:1px solid var(--line);text-decoration:none}
+.work li:last-child a{border-bottom:1px solid var(--line)}
+.work strong{font:800 clamp(1.25rem,2.6vw,1.9rem)/1.15 var(--display)}
+.work span{color:var(--soft)}
+.work b{color:var(--lime);font-weight:700}
+.work a:hover strong{color:var(--lime)}
+/* price */
+.plans{display:grid;grid-template-columns:1.15fr .85fr;margin-top:44px;gap:20px}
+.plan{background:var(--raised);border-radius:14px;padding:clamp(24px,3.5vw,40px);display:flex;flex-direction:column}
+.plan .price{font:800 clamp(2.2rem,4.5vw,3.3rem)/1 var(--display);margin:18px 0 6px;color:var(--lime)}
+.plan .terms{color:var(--soft)}
+.plan ul{margin:24px 0 0;padding-left:1.15em}.plan li{padding:4px 0}.plan li::marker{color:var(--lime)}
+/* 14 days */
+.lime{background:var(--lime);color:var(--ink)}
+.days{list-style:none;padding:0;margin-top:44px;display:grid;grid-template-columns:2fr 4fr 6fr 2fr;gap:14px}
+.days li{border-top:6px solid var(--ink);padding-top:14px}
+.days b{font:800 1.15rem var(--display);display:block;margin-bottom:6px}
+.fine{margin-top:36px}
+/* faq */
+details{border-top:1px solid var(--line)}details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;padding:20px 0;font-weight:700;font-size:1.125rem}
+details p{padding-bottom:22px;color:var(--soft)}
+/* form */
+form{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+label{display:block;font-weight:700}label small{font-weight:400;font-size:1rem;color:var(--on-chalk)}
+input,textarea{width:100%;margin-top:6px;padding:13px 14px;border:2px solid #8d8a83;border-radius:8px;background:#fff;color:var(--ink);font:400 1.0625rem var(--body)}
+.wide{grid-column:1/-1}
+.trap{position:absolute;left:-9999px}
+.light .btn{background:var(--ink);color:var(--chalk)}.light .btn:hover{background:#2a2a36}.light .btn:disabled{opacity:.6;cursor:wait}
+#status:not(:empty){padding:16px;border-radius:8px;background:#fff;border:2px solid var(--ink);color:var(--ink);max-width:none}
+footer{padding:36px 0;color:var(--soft)}
+footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-between}
+@media(max-width:860px){
+ nav a:not(.btn){display:none}
+ .hero .wrap,.split,.plans{grid-template-columns:1fr;gap:44px}.plans{gap:16px}
+ .days{grid-template-columns:1fr 1fr;gap:28px 14px}
+ .work a{grid-template-columns:1fr auto;gap:4px 16px}.work span{grid-column:1;grid-row:2}.work b{grid-row:1/3;grid-column:2}
+}
+@media(max-width:520px){form,.days{grid-template-columns:1fr}.logo{font-size:1.05rem}header .wrap{gap:12px}nav .btn{padding:0 13px}.answers h3,.plan h3{font-size:1.15rem}.hero .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header><div class="wrap">
+  <a class="logo" href="#main">Expedyte<span>Nova</span></a>
+  <nav aria-label="Main"><a href="#work">Work</a><a href="#price">Price</a><a href="#questions">Questions</a><a class="btn" href="#review">Free review</a></nav>
+</div></header>
+
+<main id="main">
+<section class="hero">
+  <svg class="pitch" viewBox="0 0 1400 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><path d="M1010 0v700"/><circle cx="1010" cy="350" r="230"/><path d="M0 130h210v440H0M0 240h80v220H0M210 270a110 110 0 0 1 0 160"/></svg>
+  <div class="wrap">
+    <div>
+      <h1>We help football academies <em>fill their sessions</em></h1>
+      <p class="lead">We build websites that turn parents into trial bookings. Yours can be live in 14 days.</p>
+      <div class="actions"><a class="btn" href="#review">Get a free video review</a><a class="text-link" href="#price">See prices</a></div>
+    </div>
+    <div class="demo">
+      <div class="phone" id="phone">
+        <div id="booking" style="display:contents">
+          <h2>Book a free trial</h2>
+          <p class="q" id="age-q">How old is your child?</p>
+          <div class="chips" role="group" aria-labelledby="age-q" id="ages"></div>
+          <p class="q" id="slot-q">Pick a session</p>
+          <div class="slots" role="group" aria-labelledby="slot-q" id="slots"></div>
+          <button class="go" id="go" type="button" disabled>Book trial</button>
+        </div>
+        <div class="booked" id="booked" hidden>
+          <h2 tabindex="-1" id="booked-h">Trial booked</h2>
+          <p id="booked-text"></p>
+          <p>On your site, the parent gets a confirmation and the booking comes to you.</p>
+          <button type="button" id="again" style="padding:0 18px">Try again</button>
+        </div>
+      </div>
+      <p class="caption">Try it. This demo shows what a parent sees.</p>
+    </div>
+  </div>
+</section>
+
+<section class="light"><div class="wrap split">
+  <div><h2>Answer what parents ask before they message you</h2>
+  <p>If a parent can't find the time, the place or the price, they may try the next academy. We put the answers first and the trial button beside them.</p></div>
+  <ul class="answers">
+    <li><h3>Is there a session for my child?</h3><p>Age groups, days, times and venues, laid out to read on a phone.</p></li>
+    <li><h3>Can I trust these coaches?</h3><p>Coach profiles, qualifications, DBS checks and your safeguarding policy, all easy to find.</p></li>
+    <li><h3>What will it cost?</h3><p>Clear prices, with what's included and what kit to bring.</p></li>
+    <li><h3>How do we start?</h3><p>A short trial form that sends every booking straight to you.</p></li>
+  </ul>
+</div></section>
+
+<section id="work"><div class="wrap">
+  <h2>Sports work we've already done</h2>
+  <ul class="work">
+    <li><a href="https://pouvoirfootballclub.com" target="_blank" rel="noopener"><strong>Pouvoir Football Club</strong><span>Website and branding for a grassroots team</span><b>Visit site</b></a></li>
+    <li><a href="https://raresportswearafrica.com" target="_blank" rel="noopener"><strong>Rare Sportswear Africa</strong><span>Online store for a sportswear brand</span><b>Visit site</b></a></li>
+    <li><a href="https://ayosgh.org" target="_blank" rel="noopener"><strong>AYOS Ghana</strong><span>Website for a sports development organisation</span><b>Visit site</b></a></li>
+  </ul>
+</div></section>
+
+<section id="price" style="padding-top:0"><div class="wrap">
+  <h2>Two services, clear prices</h2>
+  <div class="plans">
+    <div class="plan"><h3>Build your website</h3><p class="price">£1,200</p><p class="terms">One payment, split in two: half to start, half at launch.</p>
+      <ul><li>Up to five pages, designed for phones first</li><li>Trial booking form</li><li>Sessions, prices, coaches and safeguarding pages</li><li>Page text written with you</li><li>Set up so Google can find you</li></ul></div>
+    <div class="plan"><h3>Grow your sign-ups</h3><p class="price">£250</p><p class="terms">Per month, plus your ad budget.</p>
+      <ul><li>Local ads aimed at parents</li><li>Google Business Profile kept up to date</li><li>Website changes and support</li><li>A monthly report of trials booked</li></ul></div>
+  </div>
+</div></section>
+
+<section class="lime"><div class="wrap">
+  <h2>From kick-off to live in 14 days</h2>
+  <ol class="days">
+    <li><b>Days 1–2</b>We learn about your academy and gather your photos and details.</li>
+    <li><b>Days 3–6</b>We design your homepage and you tell us what to change.</li>
+    <li><b>Days 7–12</b>We build every page and connect trial bookings.</li>
+    <li><b>Days 13–14</b>You check it, then it goes live.</li>
+  </ol>
+  <p class="fine">The 14 days start once we have your deposit, photos and session details.</p>
+</div></section>
+
+<section id="questions"><div class="wrap split">
+  <div><h2>Questions academies ask</h2></div>
+  <div>
+    <details open><summary>Where are you based?</summary><p>We're a studio in Accra, Ghana, and we work UK hours. Accra is on the same time as the UK in winter and one hour behind in summer. Calls are by video or WhatsApp.</p></details>
+    <details><summary>We already use a booking system. Can we keep it?</summary><p>Yes. If your system gives you a booking link, your new website can send parents straight to it.</p></details>
+    <details><summary>Do you guarantee new players?</summary><p>No, and be careful of anyone who does. Results depend on your area, prices and coaching. We track trial bookings so you can see what the website brings in.</p></details>
+    <details><summary>Who owns the website?</summary><p>You do, once the final payment is made. That includes your domain name and all your content.</p></details>
+    <details><summary>Do I need the monthly service?</summary><p>No. You can take the website on its own and add the monthly service later.</p></details>
+  </div>
+</div></section>
+
+<section class="light" id="review"><div class="wrap split">
+  <div><h2>Get a free video review</h2>
+  <p>Send us your academy's website or social page. We'll record a two-minute video showing what could be stopping parents from booking.</p>
+  <p>Prefer email? Write to <a href="mailto:hello@expedytenova.com">hello@expedytenova.com</a>.</p></div>
+  <form id="form" action="contact.php" method="post">
+    <label>Your name<input name="name" autocomplete="name" maxlength="100" required></label>
+    <label>Academy name<input name="academy" autocomplete="organization" maxlength="150" required></label>
+    <label>Email<input type="email" name="email" autocomplete="email" maxlength="200" required></label>
+    <label>Phone or WhatsApp <small>(optional)</small><input type="tel" name="phone" autocomplete="tel" maxlength="40"></label>
+    <label class="wide">Website or social page <small>(optional)</small><input name="website" maxlength="300"></label>
+    <label class="wide">What would you like to improve? <small>(optional)</small><textarea name="message" rows="4" maxlength="3000"></textarea></label>
+    <div class="trap" aria-hidden="true"><label>Leave this empty<input name="company_fax" tabindex="-1" autocomplete="off"></label></div>
+    <p class="wide">We'll only use your details to reply to you.</p>
+    <div class="wide"><button class="btn" type="submit">Get my free review</button></div>
+    <p class="wide" id="status" role="status"></p>
+  </form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Expedyte Nova. Accra, Ghana.</span><a href="mailto:hello@expedytenova.com">hello@expedytenova.com</a></div></footer>
+
+<script>
+(() => {
+  const $ = id => document.getElementById(id);
+  // Booking demo: sample data only, nothing is sent.
+  const sessions = {
+    'U6–U8': [['Saturday','9:00am'],['Sunday','10:00am']],
+    'U9–U11': [['Tuesday','5:00pm'],['Saturday','10:15am']],
+    'U12–U14': [['Wednesday','6:00pm'],['Saturday','11:30am']]
+  };
+  let age, slot;
+  const press = (group, btn) => group.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', b === btn));
+  function button(html, group, onClick) {
+    const b = document.createElement('button');
+    b.type = 'button'; b.innerHTML = html; b.setAttribute('aria-pressed', 'false');
+    b.onclick = () => { press(group, b); onClick(); };
+    group.append(b); return b;
+  }
+  function showSlots() {
+    slot = null; $('go').disabled = true; $('slots').replaceChildren();
+    sessions[age].forEach(([d, t]) => button(`<span>${d}</span><span>${t}</span>`, $('slots'), () => { slot = `${d} at ${t}`; $('go').disabled = false; }));
+  }
+  Object.keys(sessions).forEach((a, i) => {
+    const b = button(a, $('ages'), () => { age = a; showSlots(); });
+    if (i === 1) b.click();
+  });
+  $('go').onclick = () => {
+    $('booked-text').textContent = `${age}, ${slot}.`;
+    $('booking').style.display = 'none'; $('booked').hidden = false; $('booked-h').focus();
+  };
+  $('again').onclick = () => { $('booked').hidden = true; $('booking').style.display = 'contents'; showSlots(); $('ages').querySelector('[aria-pressed=true]').focus(); };
+
+  // Enquiry form: only says "sent" when the server confirms it.
+  const form = $('form'), status = $('status'), submit = form.querySelector('[type=submit]');
+  form.addEventListener('submit', async e => {
+    e.preventDefault();
+    submit.disabled = true; status.textContent = 'Sending…';
+    const data = new FormData(form);
+    try {
+      const r = await fetch(form.action, { method: 'POST', body: data, headers: { Accept: 'application/json' } });
+      const j = await r.json();
+      if (!r.ok || j.ok !== true) throw new Error();
+      form.reset();
+      status.textContent = 'Thanks, your request has been sent. We\'ll reply by email.';
+    } catch {
+      const body = ['name','academy','email','phone','website','message'].map(k => `${k}: ${data.get(k)}`).join('\n');
+      const a = document.createElement('a');
+      a.href = 'mailto:hello@expedytenova.com?subject=' + encodeURIComponent('Free video review') + '&body=' + encodeURIComponent(body);
+      a.textContent = 'Send it by email instead';
+      status.replaceChildren('Your request wasn\'t sent. ', a, '. Your details are still in the form.');
+    }
+    submit.disabled = false;
+  });
+})();
+</script>
+</body>
+</html>
