@@ -63,6 +63,8 @@ h1 em{font-style:normal;color:var(--lime)}
 .phone :focus-visible{outline-color:#3d6b00}
 .booked p{margin:14px 0}
 .caption{margin-top:14px;text-align:center;color:var(--soft);font-size:1rem}
+.band{display:block;width:100%;height:clamp(240px,42vw,580px);object-fit:cover;object-position:50% 8%}
+.photo{display:block;width:100%;height:auto;margin-top:32px;border-radius:14px}
 /* parents */
 .light{background:var(--chalk);color:var(--ink)}
 .light p{color:var(--on-chalk)}
@@ -153,6 +155,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
   </div>
 </section>
 
+<img class="band" src="images/training.webp" width="1800" height="1056" alt="Football players in blue kit warming up with balls on a training pitch">
+
 <section class="light"><div class="wrap split">
   <div><h2>Answer what parents ask before they message you</h2>
   <p>If a parent can't find the time, the place or the price, they may try the next academy. We put the answers first and the trial button beside them.</p></div>
@@ -195,7 +199,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 </div></section>
 
 <section id="questions"><div class="wrap split">
-  <div><h2>Questions academies ask</h2></div>
+  <div><h2>Questions academies ask</h2>
+  <img class="photo" src="images/ball.webp" width="900" height="810" alt="A football boot resting on top of a ball on grass" loading="lazy"></div>
   <div>
     <details open><summary>Where are you based?</summary><p>We're a studio in Accra, Ghana, and we work UK hours. Accra is on the same time as the UK in winter and one hour behind in summer. Calls are by video or WhatsApp.</p></details>
     <details><summary>We already use a booking system. Can we keep it?</summary><p>Yes. If your system gives you a booking link, your new website can send parents straight to it.</p></details>
@@ -208,7 +213,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:12px 32px;justify-content:space-bet
 <section class="light" id="review"><div class="wrap split">
   <div><h2>Get a free video review</h2>
   <p>Send us your academy's website or social page. We'll record a two-minute video showing what could be stopping parents from booking.</p>
-  <p>Prefer email? Write to <a href="mailto:hello@expedytenova.com">hello@expedytenova.com</a>.</p></div>
+  <p>Prefer email? Write to <a href="mailto:hello@expedytenova.com">hello@expedytenova.com</a>.</p>
+  <img class="photo" src="images/match.webp" width="900" height="595" alt="Two teams lining up for a free kick in front of a small stand" loading="lazy"></div>
   <form id="form" action="contact.php" method="post">
     <label>Your name<input name="name" autocomplete="name" maxlength="100" required></label>
     <label>Academy name<input name="academy" autocomplete="organization" maxlength="150" required></label>
